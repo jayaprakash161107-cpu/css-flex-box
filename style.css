@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+div{
+    display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   background-color: blueviolet;
+   color: white;
+   padding: 10px;
+}
+.navbar{
+    font-size: 23px;
+    font-weight: bold;
+}
+.navlink{
+    display: flex;
+    list-style: none;
+    gap: 10px;   
+    
+}
+.navlink a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.navbut{
+    padding: 10px;
+    border: none;
+    background-color: goldenrod;
+}
+.navbut:hover{
+    color: white;
+    background-color: yellowgreen;
+    cursor: pointer;
+}
+ 
+    
